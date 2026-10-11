@@ -1,0 +1,4 @@
+Ring menu and recent-apps bubbles now fan out along a smooth arc instead of a straight row.
+Bubbles no longer overlap at any size or spacing.
+The automation permission now really switches off all entry points (broadcast and activity intents).
+New app icon.

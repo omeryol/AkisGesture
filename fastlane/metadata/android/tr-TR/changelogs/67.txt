@@ -1,0 +1,4 @@
+Halka menüsü ve son uygulamalar artık düz sıra yerine yumuşak bir yay üzerinde diziliyor.
+Baloncuklar artık hiçbir boyut/aralıkta üst üste binmiyor.
+Otomasyon izni artık tüm giriş noktalarını (broadcast ve activity intent) gerçekten kapatıyor.
+Yeni uygulama simgesi.

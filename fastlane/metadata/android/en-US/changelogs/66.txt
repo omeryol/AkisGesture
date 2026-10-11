@@ -1,0 +1,4 @@
+Fixed the active edge tab resetting to the right edge when adding or editing gestures.
+Streamlined Protection tab with compact status switches and clearer alerts for missing permissions.
+Root tools reorganized into Tier 1 (automatic repair) and Tier 2 (periodic watchdog).
+Hardened exported components against unauthorized intents.

@@ -1,0 +1,5 @@
+Alt kenardan yatay uygulama değiştirme düzeltildi (önceden sessizce iptal oluyordu).
+Erişilebilirlik servisinin kendini onarma mekanizması çok daha güvenilir (overlay pencerelerini doğruluyor, art arda başarısızlıkta yavaşlıyor).
+Uygulama profili kuralları artık alakasız bir ayar değişikliğiyle ezilmiyor.
+Kısayol ve tuş etiketleri artık yeniden başlatma ve yedek geri yüklemede korunuyor.
+Hızlı ayarlar kutucuğundaki bellek sızıntısı ve kilitlenme riski giderildi.

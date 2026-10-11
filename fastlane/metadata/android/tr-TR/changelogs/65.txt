@@ -1,0 +1,4 @@
+Organik kenar animasyonları akışkanlar mekaniği ve doğal ışık geçirgenliğiyle yeniden tasarlandı.
+Canlı Hero durum kartlı ve tek dokunuşlu teşhis panelli yeni Ana Sayfa.
+Hareket önizlemeleri modern 19.5:9 telefon oranlarına güncellendi.
+Alt kenar bölümleri artık koordinat sırasına göre deterministik diziliyor.

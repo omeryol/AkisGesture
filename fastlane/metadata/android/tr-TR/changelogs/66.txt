@@ -1,0 +1,4 @@
+Kural eklerken/düzenlerken kenar sekmesinin sağ kenara sıfırlanması sorunu giderildi.
+Koruma sekmesi sadeleştirildi: kompakt durum anahtarları ve daha net eksik izin uyarıları.
+Root araçları "1. Kademe: Otomatik Onarım" ve "2. Kademe: Periyodik Nöbetçi" olarak ayrıldı.
+Dışa açık bileşenler yetkisiz intent'lere karşı sıkılaştırıldı.

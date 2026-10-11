@@ -1,0 +1,4 @@
+Organic edge animations rebuilt with fluid mechanics and natural light transmittance.
+New live Home screen with a Hero status card and a one-tap diagnostic panel.
+Edge gesture previews updated to modern 19.5:9 phone ratios.
+Bottom edge sections now ordered deterministically by coordinate.

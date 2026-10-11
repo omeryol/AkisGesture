@@ -1,0 +1,5 @@
+Bottom-edge horizontal app switching fixed (used to be silently cancelled).
+Accessibility self-repair is now far more reliable (verifies overlay windows, backs off after repeated failures).
+Per-app profile rules can no longer be overwritten by an unrelated settings change.
+App shortcut and key-code labels now survive restarts and backup restores.
+Fixed a memory leak and an ANR risk in the Quick Settings tile.
